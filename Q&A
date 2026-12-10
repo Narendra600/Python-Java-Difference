@@ -23,3 +23,38 @@ A7: Students were asked to use AI tools like ChatGPT or Copilot to create a UI f
 
 Q8: Are external libraries used in the countdown timer program?
 A8: No, the countdown timer program did not use any external or pre-built libraries. It was entirely built using custom logic and functions without any import statements.
+
+
+
+
+Here are Q&A based on the last 25 minutes of the session:
+
+Q1: What is Boto3?
+A1: Boto3 is a Python library and an SDK (Software Development Kit) used to build automations within AWS. It helps integrate Python coding language with AWS services for automation purposes.
+
+Q2: How do you install Boto3?
+A2: You install Boto3 using the pip package manager by running the command: pip install boto3 in the terminal (CMD), preferably run as administrator.
+
+Q3: What is pip?
+A3: Pip is a package manager for Python used to download and install libraries/packages. In most full Python installations, pip comes pre-installed.
+
+Q4: What happens when you write "import boto3" in a Python file?
+A4: It imports the Boto3 library that was previously installed, making it available for use in the code.
+
+Q5: What was the hands-on task demonstrated?
+A5: A new folder called "AWS Automations" was created, a file named user.py was created inside it, and code was written to create an IAM user using the Boto3 client.
+
+Q6: Where can you find Boto3 documentation and examples?
+A6: The official AWS documentation website contains all resources, tools, services, and code examples including IAM user creation, deletion, roles, groups, and login examples.
+
+Q7: What common error can occur when running pip install boto3?
+A7: One common error is "pip is not recognized as an internal or external command," which usually means Python or pip is not properly installed or not added to the system PATH.
+
+Q8: Where should the pip install command be run?
+A8: It should be run in CMD (Command Prompt), not inside an IDE terminal, and CMD should be opened as an administrator.
+
+Q9: What was the activity given to students regarding UI?
+A9: Students were asked to use AI tools like ChatGPT or Copilot to create a UI for the stopwatch/timer application and share a screenshot.
+
+Q10: What is the importance of prompt engineering mentioned?
+A10: The instructor mentioned that giving a good prompt to AI tools matters a lot, and a dedicated class on prompt engineering will be conducted in the next session.
