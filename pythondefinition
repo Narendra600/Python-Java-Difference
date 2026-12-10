@@ -23,3 +23,26 @@ Practical demonstration - The instructor showed how to check Python version, ent
 Modules - Defined as a collection of predefined code, functions, and variables that are ready to use by importing them.
 
 The session set the foundation for upcoming automation projects using Python and Boto3.
+
+
+
+Here is a summary of the last 25 minutes of the session:
+
+The session covered several key topics related to Python programming and AWS automation using Boto3.
+
+Python Programming Concepts:
+The instructor discussed user input handling, variable definition, and function creation in Python. A countdown timer program was used as a practical example to explain how functions are defined using "def", how variables and parameters work, and how loops run until a condition (like reaching zero) is met. The instructor also touched on interview questions related to variables and functions, such as how to define a variable, how to define a function, and how to call a function.
+
+AI Tools for Learning:
+The instructor encouraged students to use AI tools like ChatGPT and GitHub Copilot to understand code better. He suggested asking AI to explain code as if explaining to a fifth-grade student, or to describe the execution flow of a program. Students were also encouraged to use AI to build a UI (like a stopwatch or clock) with specific color preferences as a fun exercise.
+
+Introduction to Boto3:
+The session then transitioned to Boto3, which is a Python library and AWS SDK (Software Development Kit) used for building automations within AWS. The instructor explained that Boto3 is not used in general software development but specifically in automation development for AWS services.
+
+Installing Boto3:
+The instructor demonstrated how to install Boto3 using the pip package manager with the command "pip install boto3". Some students faced issues such as pip not being recognized, which was resolved by running the command prompt as an administrator. The instructor clarified that pip comes bundled with Python in most cases but may need separate installation in some setups.
+
+Boto3 Documentation:
+Toward the end, the instructor navigated the Boto3 documentation website to show students how to find examples and resources for AWS services like IAM (Identity and Access Management), including creating users, deleting users, and managing roles and groups.
+
+Overall, the session was a blend of Python basics, practical coding exercises, and an introduction to cloud automation using Boto3.
