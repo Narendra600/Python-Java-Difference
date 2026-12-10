@@ -46,3 +46,19 @@ Boto3 Documentation:
 Toward the end, the instructor navigated the Boto3 documentation website to show students how to find examples and resources for AWS services like IAM (Identity and Access Management), including creating users, deleting users, and managing roles and groups.
 
 Overall, the session was a blend of Python basics, practical coding exercises, and an introduction to cloud automation using Boto3.
+
+
+
+Here is a summary of the key topics and Q&A from approximately the last 25 minutes of the session:
+
+Boto3 and pip installation: Students asked about how to install Boto3. The instructor explained that Boto3 is a Python library and SDK used for AWS automation. The command pip install boto3 was demonstrated. Some students faced issues like "pip not recognized" which was resolved by running CMD as administrator.
+
+Boto3 documentation: The instructor navigated to the AWS Boto3 documentation website and showed students how to find examples for IAM user creation, deletion, roles, and groups. He emphasized that all requirements and resources are available in the documentation.
+
+User-defined functions: The instructor explained how to define a function using def, how to call a function, and how to define variables. He mentioned these are common interview questions: how to define a variable, how to define a function, and how to call a function.
+
+Countdown timer program: A countdown timer program was discussed and explained line by line. The instructor used Copilot to help explain code and encouraged students to use AI tools like ChatGPT and Copilot to understand code execution flow.
+
+AI and prompt engineering: The instructor encouraged students to use AI to build UIs for their projects (like a stopwatch or clock). He also mentioned that prompt engineering will be taught in the next class, so students who do not know how to give good prompts should wait for that session.
+
+New AWS Automation folder: Toward the end, the instructor created a new folder called AWS Automations, opened it in Visual Studio Code, and created an empty file called user.py, preparing to write IAM automation code using Boto3 without any AI assistance.
