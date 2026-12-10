@@ -1,1 +1,25 @@
+Here are Q&A based on the session:
 
+Q1: What programming language and topic was covered in this session?
+A1: The session covered Python programming, focusing on basic concepts like user input, variables, functions, loops, and building small programs like a countdown timer.
+
+Q2: What was the age calculation exercise about?
+A2: Students were asked to convert a person's age into months and days. The instructor pointed out that simply multiplying by 30 days per month is logically incorrect, and developers must also consider leap years (where February has 29 days instead of 28).
+
+Q3: Why is leap year important in date calculations?
+A3: Every 4 years, one extra day is added in February. A good developer must account for this when doing date or age calculations, otherwise the result will be inaccurate.
+
+Q4: What was the countdown timer program about?
+A4: The instructor demonstrated a countdown timer program where a function was defined, the user provided an input number, and the program counted down to zero using a loop, then displayed a "timer complete" message.
+
+Q5: How can students understand complex code they cannot follow?
+A5: The instructor suggested using AI tools like GitHub Copilot or ChatGPT. Students can paste the code and ask it to explain like a 5th standard student, or ask for the execution flow of the program.
+
+Q6: What is the difference between two programs doing the same logic?
+A6: The instructor explained that two programs can look different in structure but perform the same logical task. One may have a "life" (like a running loop) and the other may not, but logically both achieve the same result.
+
+Q7: What was the UI assignment given to students?
+A7: Students were asked to use AI tools like ChatGPT or Copilot to create a UI for the stopwatch or timer application, choosing their own colors and design, and then send a screenshot.
+
+Q8: Are external libraries used in the countdown timer program?
+A8: No, the countdown timer program did not use any external or pre-built libraries. It was entirely built using custom logic and functions without any import statements.
