@@ -1,0 +1,25 @@
+Here is a summary of the session:
+
+The session is part of a Python with Boto3 automation course (Batch-45). The instructor, Vikas, opened by clarifying that the goal is not to learn full Python programming, but to understand Python for automation, specifically for AWS cloud using Boto3.
+
+Key topics discussed:
+
+Why different programming languages exist - because different problems require different tools and solutions.
+
+High-level vs Low-level languages - Low-level languages like C and C++ are closer to machine language and execute faster, while high-level languages are easier for humans to read and write.
+
+Why Python for DevOps and Automation - Python is open source, free, simple, easy to learn, widely adopted, has ready-made libraries, supports automation, scripting, AI, machine learning, data science, and is used by companies like Google and Netflix. It also improves resume value and salary prospects.
+
+Python history - Python was created around 1980s, gained popularity from version 2 onwards around 2000, but Python 2 is now outdated. Python 3 (from around 2008-2018) is the current standard and the only version to use.
+
+Scripting vs Programming - Scripting executes line by line (interpreted), while programming involves compiling all code at once to build an application. Python is an interpreted language, so no compilation is needed.
+
+Python vs Java - In Java, code must be compiled into machine language (class file) before execution. Python runs line by line without compilation.
+
+PIP - Python's package manager used to install ready-made libraries and extend capabilities.
+
+Practical demonstration - The instructor showed how to check Python version, enter and exit the Python interactive shell, and briefly covered installing Python on Windows. Students were also introduced to using Visual Studio Code as the IDE for writing Python programs.
+
+Modules - Defined as a collection of predefined code, functions, and variables that are ready to use by importing them.
+
+The session set the foundation for upcoming automation projects using Python and Boto3.
